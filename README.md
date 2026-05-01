@@ -1,4 +1,4 @@
-# task
+# Task Manager App by Aastha Verma
 
 A new Flutter project.
 
